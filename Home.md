@@ -4,7 +4,7 @@
 
 * Casos de uso – _Concluido._ <br>
 * Entidade Relacionamento – _Concluido._ <br>
-* Sequência – _Pendente._ <br>
+* Sequência – _Concluido._ <br>
 * Classe – _Pendente._ <br>
 
 ## **Script SQL:** <br>
