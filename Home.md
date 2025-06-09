@@ -2,7 +2,7 @@
 
 ## **Digramas de:** <br>
 
-* Casos de uso – _Em processo de edição._ <br>
+* Casos de uso – _Concluido._ <br>
 * Entidade Relacionamento – _Concluido._ <br>
 * Sequência – _Pendente._ <br>
 * Classe – _Pendente._ <br>
