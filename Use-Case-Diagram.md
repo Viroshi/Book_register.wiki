@@ -1,2 +1,2 @@
 # Visão do Diagrama de casos de uso
-![{99CB86AE-AB67-451C-A631-9BF87B2BA76F}](https://github.com/user-attachments/assets/69895914-4fed-49cb-9e85-93ba0210f891)
+![{9977C9A7-317D-4F9B-99C3-14934A6BE8A3}](https://github.com/user-attachments/assets/b19a49d9-256f-41f2-8b74-2642a9fb964e)
