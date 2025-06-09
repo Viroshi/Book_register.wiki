@@ -24,6 +24,7 @@
 ## **Página WEB Responsiva:** <br>
 * Tela de Login - _Concluido._ <br>
 * Tela principal - _Pendente._ <br>
+* Tela de leitura de livros - _Pendete._ <br>
 * Tela de postagem de livros - _Pendente._ <br>
 * Tela de edição de livros - _Pendente._ <br>
 
